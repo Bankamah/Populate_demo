@@ -1,0 +1,6 @@
+{
+  "name": "populate-demo",
+  "version": "1.0.0",
+  "description": "Populate the CORE backend Dashboard with demo analytics data over HTTP (Top Movies / Top TV Shows).",
+  "author": { "name": "Bankamah" }
+}

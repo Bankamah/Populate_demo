@@ -1,0 +1,14 @@
+{
+  "name": "populate-demo",
+  "owner": {
+    "name": "Bankamah"
+  },
+  "description": "Sourcetoad CORE demo-data skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "populate-demo",
+      "source": "./",
+      "description": "Populate the CORE backend Dashboard with demo analytics data over HTTP (Top Movies / Top TV Shows)."
+    }
+  ]
+}
